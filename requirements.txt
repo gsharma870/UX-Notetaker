@@ -1,0 +1,23 @@
+# Core framework — 1.35+ required for st.audio_input()
+streamlit>=1.35.0
+
+# PDF parsing (PyMuPDF; imported as 'fitz')
+PyMuPDF>=1.24.0
+
+# DOCX parsing
+python-docx>=1.0.0
+
+# Audio format conversion (webm/ogg -> wav)
+# IMPORTANT: also requires ffmpeg binary installed on system PATH
+# Windows: winget install Gyan.FFmpeg
+pydub>=0.25.1
+
+# Local transcription (free, no API key, ~74MB model on first use)
+openai-whisper>=20231117
+
+# Fallback transcription via free Google Web Speech API (requires internet)
+SpeechRecognition>=3.10.0
+
+# Whisper runtime dependencies
+numpy>=1.24.0
+torch>=2.0.0
